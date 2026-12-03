@@ -1,6 +1,6 @@
-# macOS 预览版 · 0.1.0-preview.7
+# macOS 预览版 · 0.1.0-preview.9
 
-[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.7/Pebbleglade-0.1.0-preview.7-arm64.dmg) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.7)
+[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.9/Pebbleglade-0.1.0-preview.9-arm64.dmg) · [下载 ZIP](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.9/Pebbleglade-0.1.0-preview.9-arm64.zip) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.9)
 
 ## 当前范围
 
@@ -22,7 +22,7 @@ Intel Mac、Windows 和 Linux 版本暂未发布。
 也可解压 ZIP，将其中的应用放入 Applications。
 DMG 与 ZIP 包含同一版本，通常选一种安装方式即可。
 
-本版转用 Developer ID 签名。
+本版沿用 Developer ID 签名。
 应用与 DMG 均已通过 Apple 公证并附加票据。
 Apple 公证不等同于 App Store 审核。
 
@@ -30,6 +30,17 @@ Apple 公证不等同于 App Store 审核。
 首次打开时，macOS 仍可能询问是否打开从互联网下载的应用。
 确认应用名称和来源后，按系统提示打开即可。
 跨机首次安装体验仍待新 Mac 实测。
+
+## 画布操作
+
+- 触控板两指滑动可横向、纵向平移，无需按键。
+- 捏合用于缩放，普通鼠标滚轮围绕指针缩放。
+- 中键拖动继续用于平移，框选与素材拖动保留。
+- 长文本、Markdown 预览和设置面板保留自身滚动。
+
+若输入识别不确定，画布会回退到鼠标缩放行为。
+若睡眠唤醒后手势异常，可保存后重开应用再试。
+本版已完成自动化成品验收，真人捏合、惯性和睡眠唤醒体验仍待反馈。
 
 ## Agent 与备注
 
@@ -49,9 +60,11 @@ Agent 可通过 MCP 读写同一份备注。
 
 ## 更新
 
-Preview 3–6 用户都需手动覆盖安装 Preview 7 一次。
-Preview 7 更换了签名证书。
-旧版内置更新器会拒绝这次跨证书更新，Preview 6 也需手动安装。
+Preview 3–6 用户需手动覆盖安装本版一次。
+Preview 7 起使用 Developer ID 证书。
+Preview 3–6 的旧更新器会拒绝跨证书更新。
+Preview 7 及后续版本沿用同一签名身份。
+同证书更新仍受网络和系统环境影响，可手动安装本版。
 
 保存并退出旧应用，把本版拖入 Applications 并选择替换即可。
 不用卸载，也不用删除画布、设置或本地数据。

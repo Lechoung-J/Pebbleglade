@@ -39,17 +39,18 @@ AIGC 和视觉创作者，可以用它整理氛围、光线、材质和构图。
 
 ## 现在可以下载吗？
 
-Preview 7 面向 Apple Silicon Mac（M 系列），需要 macOS 12 或更新版本。
-下载入口见 [macOS 预览版 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.7)。
-本版转用 Developer ID 签名。
+Preview 9 面向 Apple Silicon Mac（M 系列），需要 macOS 12 或更新版本。
+下载入口见 [macOS 预览版 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.9)。
+本版沿用 Developer ID 签名。
 应用与 DMG 均已通过 Apple 公证并附加票据。
 Apple 公证不等同于 App Store 审核。
 安装方式和已知范围见 [下载说明](DOWNLOAD_PREVIEW.md)。
 
 ## 如何更新？
 
-Preview 3–6 用户都需手动覆盖安装 Preview 7 一次。
-Preview 7 更换了签名证书，旧版内置更新器会拒绝跨证书更新。
+Preview 3–6 用户需手动覆盖安装本版一次。
+Preview 7 起使用 Developer ID，旧更新器会拒绝跨证书更新。
+Preview 7 及后续版本沿用同一签名身份。
 保存并退出旧版，把新应用拖入 Applications，选择替换即可。
 不用卸载，也不用删除画布、设置或本地数据。
 

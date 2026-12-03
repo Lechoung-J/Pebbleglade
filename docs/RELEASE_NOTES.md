@@ -1,4 +1,34 @@
-# 0.1.0-preview.7
+# 0.1.0-preview.9
+
+[下载与安装](DOWNLOAD_PREVIEW.md) · [GitHub Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.9)
+
+本版改善触控板平移，并修正混合输入识别。
+
+## 本版调整
+
+- 触控板两指滑动可横向、纵向平移画布，无需按键。
+- 修复遗留滚动输入可能将鼠标缩放误识别为平移的问题。
+- 保留捏合缩放、鼠标指针缩放、中键平移及对象拖动。
+- 文本、Markdown 预览和面板保留原生滚动。
+
+## 验证状态与已知范围
+
+App 与 DMG 均使用 Developer ID 签名，已公证并附加票据。
+签名成品已完成隔离运行、输入回归、保存和 MCP 检查。
+最终 ZIP、DMG、更新清单及下载摘要已核对。
+
+极近的混合输入或识别异常时，会回退到鼠标缩放行为。
+若睡眠唤醒后手势异常，可保存后重开应用再试。
+本版真人捏合、惯性、实体鼠标及睡眠唤醒体验仍待反馈。
+跨机首次下载打开与自动升级体验不等同于自动化验收。
+
+适用于 Apple Silicon Mac，macOS 12 或更新版本。
+Preview 3–6 用户需手动覆盖安装本版一次。
+Preview 7 及后续版本沿用同一 Developer ID 身份。
+
+---
+
+## 0.1.0-preview.7（历史版本）
 
 [下载与安装](DOWNLOAD_PREVIEW.md) · [GitHub Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.7)
 
