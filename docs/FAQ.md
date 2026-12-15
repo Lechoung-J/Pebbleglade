@@ -39,8 +39,8 @@ AIGC 和视觉创作者，可以用它整理氛围、光线、材质和构图。
 
 ## 现在可以下载吗？
 
-Preview 9 面向 Apple Silicon Mac（M 系列），需要 macOS 12 或更新版本。
-下载入口见 [macOS 预览版 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.9)。
+Preview 11 面向 Apple Silicon Mac（M 系列），需要 macOS 12 或更新版本。
+下载入口见 [macOS 预览版 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.11)。
 本版沿用 Developer ID 签名。
 应用与 DMG 均已通过 Apple 公证并附加票据。
 Apple 公证不等同于 App Store 审核。

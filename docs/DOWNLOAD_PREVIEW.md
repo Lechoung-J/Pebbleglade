@@ -1,6 +1,6 @@
-# macOS 预览版 · 0.1.0-preview.9
+# macOS 预览版 · 0.1.0-preview.11
 
-[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.9/Pebbleglade-0.1.0-preview.9-arm64.dmg) · [下载 ZIP](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.9/Pebbleglade-0.1.0-preview.9-arm64.zip) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.9)
+[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.11/Pebbleglade-0.1.0-preview.11-arm64.dmg) · [下载 ZIP](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.11/Pebbleglade-0.1.0-preview.11-arm64.zip) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.11)
 
 ## 当前范围
 
@@ -37,6 +37,10 @@ Apple 公证不等同于 App Store 审核。
 - 捏合用于缩放，普通鼠标滚轮围绕指针缩放。
 - 中键拖动继续用于平移，框选与素材拖动保留。
 - 长文本、Markdown 预览和设置面板保留自身滚动。
+- 大范围布局可继续缩小；右下导航只保留素材分布和视口框。
+- 点击或拖动导航框可定位。画布移出视野时，点击右下角适配图标或按 F 找回全部素材。
+- 视频导入和重开画布时默认静音，需用静音按钮或音量条手动开声。
+- 视频名称与图片一样，仅单选时显示，取消或多选后隐藏。
 
 若输入识别不确定，画布会回退到鼠标缩放行为。
 若睡眠唤醒后手势异常，可保存后重开应用再试。
