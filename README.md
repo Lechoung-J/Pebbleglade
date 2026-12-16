@@ -40,9 +40,9 @@ Pebbleglade 把这些判断留在同一张情绪板上。Agent 拿到的不只�
 
 ## 现在
 
-> **macOS 预览版：0.1.0-preview.11。**<br>
-> [下载 Apple Silicon（M 系列）DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.11/Pebbleglade-0.1.0-preview.11-arm64.dmg) · [发行说明与安装方式](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.11)<br>
-> 大画布可全局缩放，右下无文字导航框支持拖动定位；视频打开默认静音。<br>
+> **macOS 预览版：0.1.0-preview.12。**<br>
+> [下载 Apple Silicon（M 系列）DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.12/Pebbleglade-0.1.0-preview.12-arm64.dmg) · [发行说明与安装方式](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.12)<br>
+> 升级大画布 v3 原始资产存储，支持 GB 级参考板、多板合并、重复图片对比去重与画布内复制粘贴复用原素材。<br>
 > 使用 Developer ID 签名，应用与 DMG 均已通过 Apple 公证并附加票据。<br>
 > 适用于 Apple Silicon Mac，macOS 12 或更新版本。Intel Mac、Windows 与 Linux 版本暂未发布。
 

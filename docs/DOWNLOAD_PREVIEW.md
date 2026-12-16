@@ -1,6 +1,6 @@
-# macOS 预览版 · 0.1.0-preview.11
+# macOS 预览版 · 0.1.0-preview.12
 
-[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.11/Pebbleglade-0.1.0-preview.11-arm64.dmg) · [下载 ZIP](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.11/Pebbleglade-0.1.0-preview.11-arm64.zip) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.11)
+[下载 Apple Silicon DMG](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.12/Pebbleglade-0.1.0-preview.12-arm64.dmg) · [下载 ZIP](https://github.com/Lechoung-J/Pebbleglade/releases/download/v0.1.0-preview.12/Pebbleglade-0.1.0-preview.12-arm64.zip) · [查看 Release](https://github.com/Lechoung-J/Pebbleglade/releases/tag/v0.1.0-preview.12)
 
 ## 当前范围
 
@@ -59,6 +59,8 @@ Agent 可通过 MCP 读写同一份备注。
 ## 文件与数据
 
 旧 `.kanvaz` 首次保存时需另存为 `.pebb`。
+Preview 12 可打开旧 v2 `.pebb` 和旧 JSON 画布；新保存的 `.pebb` 为 v3 原始资产格式，支持 GB 级大画布与内容去重，旧版 Preview 11 会拒绝打开 v3 文件。
+可通过「文件 → Import / Merge Boards…」合并多张画布，通过「编辑 → Find Duplicate Images…」对比并可撤销地精简重复图片摆放。
 重要画布请保留自己的备份。
 应用数据和最近列表保存在本机，使用独立的 Pebbleglade 数据目录。
 
